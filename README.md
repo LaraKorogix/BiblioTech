@@ -48,38 +48,33 @@ Linguagem: Python 3.x
 
 Python 3.10 ou superior
 
-pip (gerenciador de pacotes Python)
+## 🔧 Instalação
 
-Ambiente virtual (opcional, porém recomendado)
+1. **Clone o repositório** (se aplicável) ou navegue até a pasta do projeto:
+   ```bash
+   cd bibliotech
+   ```
 
-🔧 Instalação
+2. **Instale as dependências**:
+   ```bash
+   pip install django
+   ```
 
-Acesse a pasta do projeto:
+3. **Execute as migrações**:
+   ```bash
+   python manage.py makemigrations
+   python manage.py migrate
+   ```
 
-cd bibliotech
+4. **Crie um superusuário** (opcional):
+   ```bash
+   python manage.py createsuperuser
+   ```
 
-
-Crie seu ambiente virtual (opcional, mas recomendado):
-
-python -m venv minha_venv
-minha_venv\Scripts\activate  # Windows
-
-
-Instale as dependências:
-
-pip install django djangorestframework
-
-
-Execute as migrações:
-
-python manage.py makemigrations
-python manage.py migrate
-
-
-Crie um superusuário (ou use o padrão já configurado):
-
-python manage.py createsuperuser
-
+5. **Execute o servidor**:
+   ```bash
+   python manage.py runserver
+   ```
 
 Execute o servidor:
 
@@ -214,4 +209,4 @@ Alterar modelos: catalog/models.py
 
 Criar novas rotas: editar bibliotech/urls.py
 
-Desenvolvido com ❤️ usando Django – Projeto acadêmico BiblioTech
+Desenvolvido usando Django – Projeto acadêmico BiblioTech
